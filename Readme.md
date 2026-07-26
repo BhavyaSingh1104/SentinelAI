@@ -165,6 +165,23 @@ Incident Report Generation
 - Incident Report Generator
 
 ---
+# Dashboard
+
+![Dashboard](screenshots/dashboard.png)
+![Dashboard](screenshots/dashboard filter.png)
+
+# AI Explanation
+
+![Explanation](screenshots/ai explanation.png)
+
+# Risk Score
+
+![Score](frontend/screenshots/risk.png)
+![Score](frontend/screenshots/risk distribution.png)
+
+# Search
+![Search](screenshots/users.png)
+![Explanation](screenshots/timeline&usre alerts.png)
 
 # 🔌 REST API Endpoints
 
