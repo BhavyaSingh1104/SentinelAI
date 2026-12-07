@@ -37,7 +37,7 @@ div[data-testid="stDataFrame"]{
 }
 </style>
 """,unsafe_allow_html=True)
-API = "http://127.0.0.1:8000"
+API = "https://sentinelai-ykns.onrender.com/"
 dashboard = requests.get(f"{API}/dashboard").json()
 logs = requests.get(f"{API}/logs").json()
 alerts = requests.get(f"{API}/alerts").json()
